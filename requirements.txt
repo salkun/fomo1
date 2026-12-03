@@ -1,6 +1,6 @@
 av
-mediapipe
+mediapipe==0.10.21
 numpy
-opencv-python-headless
+opencv-contrib-python==4.11.0.86
 streamlit
 streamlit-webrtc
